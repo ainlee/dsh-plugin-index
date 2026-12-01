@@ -144,6 +144,53 @@
           }
         }
       ]
+    },
+    {
+      "name": "@ainlee/dsh-webui-restart",
+      "title": {
+        "en": "Web UI Restart Button",
+        "zh": "Web UI 重啟按鈕"
+      },
+      "description": {
+        "en": "Add a safe restart button to the DSH Web UI sidebar footer. Supports wide/rail labels and confirmation before restart.",
+        "zh": "在 DSH Web UI 側欄底部新增安全重啟按鈕，支援展開/收合標籤顯示，重啟前會確認。"
+      },
+      "icon": "icons/webui-restart.svg",
+      "author": "ainlee",
+      "homepage": "https://github.com/ainlee/dsh-webui-restart",
+      "repository": {
+        "url": "https://github.com/ainlee/dsh-webui-restart"
+      },
+      "metadata": {
+        "category": "tools",
+        "keywords": [
+          "dsh",
+          "webui",
+          "restart",
+          "sidebar",
+          "button"
+        ],
+        "labels": [
+          "experimental"
+        ],
+        "sortKeys": {
+          "updated": 1796117829
+        }
+      },
+      "versions": [
+        {
+          "version": "0.2.2",
+          "publishTimestamp": 1796117829,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ainlee/dsh-webui-restart",
+            "commit": "cbe56fa2d2d16f805ab845db48fac121fe19634d"
+          },
+          "engines": {
+            "dsh": "^0.2.2-rc.5"
+          }
+        }
+      ]
     }
   ]
 }
