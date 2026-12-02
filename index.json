@@ -174,10 +174,22 @@
           "experimental"
         ],
         "sortKeys": {
-          "updated": 1796117829
+          "updated": 1796177040
         }
       },
       "versions": [
+        {
+          "version": "0.2.3",
+          "publishTimestamp": 1796177040,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ainlee/dsh-webui-restart",
+            "commit": "32fd48184824c8ce7bcbb968e1bb8444534a0898"
+          },
+          "engines": {
+            "dsh": "^0.2.2-rc.5"
+          }
+        },
         {
           "version": "0.2.2",
           "publishTimestamp": 1796117829,
