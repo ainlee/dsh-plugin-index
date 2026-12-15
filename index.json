@@ -203,6 +203,52 @@
           }
         }
       ]
+    },
+    {
+      "name": "@ainlee/dsh-sidebar-footer-manager",
+      "title": {
+        "en": "Sidebar Footer Manager",
+        "zh": "側欄底部管理器"
+      },
+      "description": {
+        "en": "Manage the DSH sidebar footer action area: compact/expanded/icon-only modes, resizable height, collapsible, responsive layout.",
+        "zh": "管理 DSH 側欄底部 action 區塊：緊湊/展開/僅圖示模式、可拖曳高度、可折疊、響應式佈局。"
+      },
+      "icon": "icons/sidebar-footer-manager.svg",
+      "author": "ainlee",
+      "homepage": "https://github.com/ainlee/dsh-sidebar-footer-manager",
+      "repository": {
+        "url": "https://github.com/ainlee/dsh-sidebar-footer-manager"
+      },
+      "metadata": {
+        "category": "interface",
+        "keywords": [
+          "dsh",
+          "sidebar",
+          "footer",
+          "compact",
+          "layout",
+          "resize"
+        ],
+        "labels": [],
+        "sortKeys": {
+          "updated": 1797327154
+        }
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797327154,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ainlee/dsh-sidebar-footer-manager",
+            "commit": "2093461ce5173294dd1963192a2c06c730a9ab54"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.3 <0.5.0"
+          }
+        }
+      ]
     }
   ]
 }
