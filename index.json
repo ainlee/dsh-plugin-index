@@ -232,7 +232,7 @@
         ],
         "labels": [],
         "sortKeys": {
-          "updated": 1797327154
+          "updated": 1797327217
         }
       },
       "versions": [
@@ -242,7 +242,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/ainlee/dsh-sidebar-footer-manager",
-            "commit": "2093461ce5173294dd1963192a2c06c730a9ab54"
+            "commit": "574c0cab4d1ce728f058ed52028bec40c1622041"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.3 <0.5.0"
